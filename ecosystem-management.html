@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Comprehensive farm ecosystem management through Zerosum Ag's integrated telemetry dashboard. Monitor climate, water, soil, plants, and ecology as interconnected systems for sustainable farming.">
+    <meta name="keywords" content="ecosystem management, farm systems, climate monitoring, water management, soil health, plant monitoring, biodiversity, telemetry dashboard, precision agriculture, sustainable farming">
+    <meta name="author" content="Zerosum Agriculture">
+    
+    <title>Farm Ecosystem Management - Zerosum Agriculture</title>
+    
+    <link rel="preload" href="assets/css/styles.css" as="style">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Main navigation">
+            <div class="nav__brand">
+                <a href="/" class="nav__logo">
+                    <span class="nav__logo-text">Zerosum Agriculture</span>
+                </a>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="insights.html" class="nav__link">Insights</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="energy-iot-carbon.html" class="nav__link">Energy IoT & Carbon</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="ecosystem-management.html" class="nav__link active">Ecosystem Management</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="farmg8.html" class="nav__link">The FarmG8</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="over-the-fence.html" class="nav__link">Over the Fence</a>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="nav__toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        <span class="hero__title-accent">Farm Ecosystem</span>
+                        <br>Management Solutions
+                    </h1>
+                    <p class="hero__description">
+                        Integrated monitoring of climate, water, soil, plants, and ecology through our comprehensive telemetry dashboard. Manage your farm as a connected ecosystem for optimal sustainability and productivity.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#ecosystem-overview" class="btn btn--primary">Ecosystem Dashboard</a>
+                        <a href="#integrated-solutions" class="btn btn--secondary">View Solutions</a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <img src="assets/images/ecosystem-hero.jpg" alt="Integrated farm ecosystem with climate, water, soil, and plant monitoring systems" loading="eager">
+                </div>
+            </div>
+        </section>
+
+        <!-- Ecosystem Overview Section -->
+        <section class="ecosystem-overview" id="ecosystem-overview">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Integrated Ecosystem Monitoring</h2>
+                    <p class="section__subtitle">Understanding the interconnected systems that drive farm productivity</p>
+                </div>
+                
+                <div class="ecosystem__intro">
+                    <p class="ecosystem__description">
+                        Your farm is a complex ecosystem where climate, water, soil, plants, and wildlife interact continuously. Our telemetry dashboard monitors these interconnected systems, providing insights that help you optimize the whole rather than managing parts in isolation.
+                    </p>
+                </div>
+
+                <div class="ecosystem__flow">
+                    <div class="flow__container">
+                        <div class="flow__item">
+                            <div class="flow__icon">🌤️</div>
+                            <h3 class="flow__title">Climate</h3>
+                            <p class="flow__description">Weather patterns, temperature, humidity, and seasonal changes drive all other systems</p>
+                        </div>
+                        <div class="flow__arrow">→</div>
+                        <div class="flow__item">
+                            <div class="flow__icon">💧</div>
+                            <h3 class="flow__title">Water</h3>
+                            <p class="flow__description">Rainfall, irrigation, and soil moisture create the foundation for plant growth</p>
+                        </div>
+                        <div class="flow__arrow">→</div>
+                        <div class="flow__item">
+                            <div class="flow__icon">🌱</div>
+                            <h3 class="flow__title">Soil</h3>
+                            <p class="flow__description">Nutrient cycling, microbial activity, and soil health support plant development</p>
+                        </div>
+                        <div class="flow__arrow">→</div>
+                        <div class="flow__item">
+                            <div class="flow__icon">🌾</div>
+                            <h3 class="flow__title">Plants</h3>
+                            <p class="flow__description">Crop health and growth respond to all environmental conditions</p>
+                        </div>
+                        <div class="flow__arrow">→</div>
+                        <div class="flow__item">
+                            <div class="flow__icon">🦋</div>
+                            <h3 class="flow__title">Ecology</h3>
+                            <p class="flow__description">Biodiversity and ecosystem services complete the sustainable cycle</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Integrated Solutions Section -->
+        <section class="integrated-solutions" id="integrated-solutions">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Comprehensive Monitoring Solutions</h2>
+                    <p class="section__subtitle">All your farm systems monitored through one integrated dashboard</p>
+                </div>
+                
+                <div class="solutions__tabs">
+                    <div class="tabs__navigation">
+                        <button class="tab__button active" data-tab="climate-water">Climate & Water</button>
+                        <button class="tab__button" data-tab="soil">Soil Health</button>
+                        <button class="tab__button" data-tab="plants-ecology">Plants & Ecology</button>
+                    </div>
+
+                    <!-- Climate & Water Tab -->
+                    <div class="tab__content active" id="climate-water">
+                        <div class="tab__grid">
+                            <div class="tab__info">
+                                <h3 class="tab__title">Climate & Water Management</h3>
+                                <p class="tab__description">
+                                    Monitor weather patterns, rainfall, and irrigation systems to optimize water use efficiency and crop timing. Our telemetry dashboard integrates weather station data with smart irrigation controls.
+                                </p>
+                                <ul class="tab__features">
+                                    <li>Real-time weather monitoring</li>
+                                    <li>Smart irrigation scheduling</li>
+                                    <li>Water use efficiency tracking</li>
+                                    <li>Drought resilience planning</li>
+                                    <li>Runoff prevention systems</li>
+                                </ul>
+                            </div>
+                            <div class="tab__services">
+                                <h4 class="services__title">Available Services</h4>
+                                <div class="service__card">
+                                    <h5>Weather Station Integration</h5>
+                                    <p>Comprehensive climate monitoring with temperature, humidity, rainfall, wind speed, and solar radiation sensors.</p>
+                                </div>
+                                <div class="service__card">
+                                    <h5>Precision Irrigation Systems</h5>
+                                    <p>Automated irrigation control based on soil moisture, weather forecasts, and crop water requirements.</p>
+                                </div>
+                                <div class="service__card">
+                                    <h5>Water Quality Monitoring</h5>
+                                    <p>Continuous monitoring of water pH, EC, temperature, and nutrient levels for optimal irrigation quality.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Soil Tab -->
+                    <div class="tab__content" id="soil">
+                        <div class="tab__grid">
+                            <div class="tab__info">
+                                <h3 class="tab__title">Soil Health Monitoring</h3>
+                                <p class="tab__description">
+                                    Track soil moisture, temperature, pH, nutrients, and organic matter to maintain optimal growing conditions. Monitor carbon sequestration and soil biology for long-term sustainability.
+                                </p>
+                                <ul class="tab__features">
+                                    <li>Multi-depth soil sensors</li>
+                                    <li>Nutrient level monitoring (NPK)</li>
+                                    <li>pH and EC tracking</li>
+                                    <li>Carbon sequestration measurement</li>
+                                    <li>Soil biology monitoring</li>
+                                </ul>
+                            </div>
+                            <div class="tab__services">
+                                <h4 class="services__title">Available Services</h4>
+                                <div class="service__card">
+                                    <h5>Multi-Depth Soil Sensors</h5>
+                                    <p>Monitor soil conditions at multiple depths (5cm, 10cm, 30cm) for comprehensive root zone analysis.</p>
+                                </div>
+                                <div class="service__card">
+                                    <h5>Nutrient Management Systems</h5>
+                                    <p>Real-time NPK monitoring with fertilizer recommendations based on crop requirements and soil conditions.</p>
+                                </div>
+                                <div class="service__card">
+                                    <h5>Carbon Credit Tracking</h5>
+                                    <p>Accurate soil organic carbon monitoring to support carbon credit programs and sustainability reporting.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Plants & Ecology Tab -->
+                    <div class="tab__content" id="plants-ecology">
+                        <div class="tab__grid">
+                            <div class="tab__info">
+                                <h3 class="tab__title">Plants & Ecology Monitoring</h3>
+                                <p class="tab__description">
+                                    Monitor crop health, growth stages, and pest pressure while tracking biodiversity and ecosystem services. Integrate plant monitoring with ecological health for sustainable farming.
+                                </p>
+                                <ul class="tab__features">
+                                    <li>Plant health sensors</li>
+                                    <li>Pest and disease detection</li>
+                                    <li>Biodiversity tracking</li>
+                                    <li>Pollinator monitoring</li>
+                                    <li>Ecosystem service measurement</li>
+                                </ul>
+                            </div>
+                            <div class="tab__services">
+                                <h4 class="services__title">Available Services</h4>
+                                <div class="service__card">
+                                    <h5>Plant Health Sensors</h5>
+                                    <p>Monitor leaf temperature, humidity, sap flow, and trunk diameter for comprehensive plant health assessment.</p>
+                                </div>
+                                <div class="service__card">
+                                    <h5>AI Pest Detection</h5>
+                                    <p>Computer vision and environmental monitoring for early pest and disease detection with treatment recommendations.</p>
+                                </div>
+                                <div class="service__card">
+                                    <h5>Biodiversity Monitoring</h5>
+                                    <p>Track beneficial insects, soil organisms, and wildlife populations to maintain ecological balance and ecosystem services.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- System Integration Section -->
+        <section class="system-integration">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Integrated Dashboard Analytics</h2>
+                    <p class="section__subtitle">See how all your farm systems work together</p>
+                </div>
+                
+                <div class="integration__grid">
+                    <div class="integration__card">
+                        <div class="integration__icon">📊</div>
+                        <h3 class="integration__title">Cross-System Analytics</h3>
+                        <p class="integration__description">
+                            Understand how climate affects soil moisture, how soil health impacts plant growth, and how plant health influences ecosystem services. Our dashboard reveals these connections.
+                        </p>
+                    </div>
+                    
+                    <div class="integration__card">
+                        <div class="integration__icon">🎯</div>
+                        <h3 class="integration__title">Predictive Modeling</h3>
+                        <p class="integration__description">
+                            Machine learning algorithms analyze patterns across all systems to predict optimal planting times, irrigation needs, and potential issues before they impact productivity.
+                        </p>
+                    </div>
+                    
+                    <div class="integration__card">
+                        <div class="integration__icon">⚡</div>
+                        <h3 class="integration__title">Automated Responses</h3>
+                        <p class="integration__description">
+                            Smart automation responds to ecosystem changes - adjusting irrigation based on weather forecasts and soil moisture, or alerting to pest pressure based on climate conditions.
+                        </p>
+                    </div>
+                    
+                    <div class="integration__card">
+                        <div class="integration__icon">🌍</div>
+                        <h3 class="integration__title">Sustainability Metrics</h3>
+                        <p class="integration__description">
+                            Track water use efficiency, carbon sequestration, biodiversity indices, and ecosystem health metrics to demonstrate and improve your farm's sustainability performance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits-section">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Ecosystem Management Benefits</h2>
+                    <p class="section__subtitle">Why integrated monitoring delivers better results</p>
+                </div>
+                
+                <div class="benefits__content">
+                    <div class="benefits__grid">
+                        <div class="benefit__item">
+                            <h3 class="benefit__title">Improved Decision Making</h3>
+                            <p class="benefit__description">
+                                Make informed decisions based on complete ecosystem data rather than isolated measurements. Understand the full impact of management choices.
+                            </p>
+                        </div>
+                        
+                        <div class="benefit__item">
+                            <h3 class="benefit__title">Resource Optimization</h3>
+                            <p class="benefit__description">
+                                Optimize water, fertilizer, and energy use by understanding system interactions. Reduce waste while maintaining or improving productivity.
+                            </p>
+                        </div>
+                        
+                        <div class="benefit__item">
+                            <h3 class="benefit__title">Risk Mitigation</h3>
+                            <p class="benefit__description">
+                                Early warning systems across all farm systems help prevent problems before they impact crops. Reduce losses from weather, pests, and diseases.
+                            </p>
+                        </div>
+                        
+                        <div class="benefit__item">
+                            <h3 class="benefit__title">Sustainability Reporting</h3>
+                            <p class="benefit__description">
+                                Comprehensive data supports carbon credit programs, sustainability certifications, and environmental compliance reporting.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta__container container">
+                <div class="cta__content">
+                    <h2 class="cta__title">Transform Your Farm Ecosystem</h2>
+                    <p class="cta__description">
+                        Implement comprehensive ecosystem monitoring with our integrated telemetry dashboard and see your farm as the connected system it truly is.
+                    </p>
+                    <a href="mailto:zerosumag@outlook.com" class="btn btn--primary">Start Ecosystem Monitoring</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <h3>Zerosum Agriculture</h3>
+                    <p>Integrated ecosystem management for sustainable farming.</p>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__group">
+                        <h4>Solutions</h4>
+                        <ul>
+                            <li><a href="ecosystem-management.html">Ecosystem Management</a></li>
+                            <li><a href="energy-iot-carbon.html">Energy & Carbon</a></li>
+                            <li><a href="farmg8.html">The FarmG8</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__group">
+                        <h4>Contact</h4>
+                        <ul>
+                            <li><a href="mailto:zerosumag@outlook.com">zerosumag@outlook.com</a></li>
+                            <li><a href="index.html#contact">Get in Touch</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2024 Zerosum Agriculture. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Tab functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabButtons = document.querySelectorAll('.tab__button');
+            const tabContents = document.querySelectorAll('.tab__content');
+
+            tabButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const targetTab = button.getAttribute('data-tab');
+
+                    // Remove active class from all buttons and contents
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    tabContents.forEach(content => content.classList.remove('active'));
+
+                    // Add active class to clicked button and corresponding content
+                    button.classList.add('active');
+                    document.getElementById(targetTab).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

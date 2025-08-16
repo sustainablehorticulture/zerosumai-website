@@ -1,0 +1,170 @@
+{
+  "siteConfig": {
+    "siteName": "ZerosumagAi",
+    "siteUrl": "https://zerosumai.au",
+    "defaultTitle": "ZerosumagAi - Smart Farming & Agricultural Technology Solutions",
+    "defaultDescription": "Leading Australian agricultural technology company specializing in smart farming, IoT solutions, carbon abatement, biodiversity management, and sustainable agriculture practices.",
+    "defaultKeywords": "smart farming Australia, agricultural technology, IoT agriculture, carbon farming, biodiversity credits, sustainable agriculture, precision farming, farm automation, renewable energy farming, net zero agriculture",
+    "author": "ZerosumagAi",
+    "language": "en-AU",
+    "locale": "en_AU",
+    "timezone": "Australia/Brisbane",
+    "currency": "AUD"
+  },
+  "socialMedia": {
+    "twitter": "@ZerosumagAi",
+    "facebook": "ZerosumagAi",
+    "linkedin": "company/zerosumagAi",
+    "youtube": "@ZerosumagAi"
+  },
+  "contact": {
+    "email": "info@zerosumai.au",
+    "phone": "+61-XXX-XXX-XXX",
+    "address": {
+      "streetAddress": "Grassgum Farm",
+      "addressLocality": "Queensland",
+      "addressRegion": "QLD",
+      "postalCode": "XXXX",
+      "addressCountry": "AU"
+    }
+  },
+  "analytics": {
+    "googleAnalytics": "G-XXXXXXXXXX",
+    "googleTagManager": "GTM-XXXXXXX",
+    "facebookPixel": "XXXXXXXXXXXXXXX",
+    "linkedinInsight": "XXXXXXX"
+  },
+  "pages": {
+    "home": {
+      "title": "ZerosumagAi - Smart Farming & Agricultural Technology Solutions Australia",
+      "description": "Transform your farm with ZerosumagAi's cutting-edge smart farming technology. IoT sensors, carbon credits, biodiversity management, and sustainable agriculture solutions across Australia.",
+      "keywords": "smart farming Australia, agricultural IoT, carbon farming, biodiversity credits, sustainable agriculture, precision farming, farm technology Queensland",
+      "canonicalUrl": "https://zerosumai.au/",
+      "ogImage": "https://zerosumai.au/assets/images/og-home.jpg"
+    },
+    "energy-iot-carbon": {
+      "title": "Energy IoT & Carbon Solutions - Smart Farm Technology | ZerosumagAi",
+      "description": "Advanced energy management, IoT monitoring, and carbon abatement solutions for modern farms. Reduce costs, increase efficiency, and earn carbon credits with ZerosumagAi technology.",
+      "keywords": "farm energy management, agricultural IoT sensors, carbon credits farming, renewable energy agriculture, smart farm monitoring, energy efficiency farming",
+      "canonicalUrl": "https://zerosumai.au/energy-iot-carbon.html",
+      "ogImage": "https://zerosumai.au/assets/images/og-energy.jpg"
+    },
+    "ecosystem-management": {
+      "title": "Ecosystem & Biodiversity Management Solutions | ZerosumagAi",
+      "description": "Comprehensive ecosystem management and biodiversity conservation solutions for sustainable farming. Monitor, protect, and enhance your farm's natural environment with advanced technology.",
+      "keywords": "biodiversity farming, ecosystem management, sustainable agriculture, environmental monitoring, conservation farming, biodiversity credits Australia",
+      "canonicalUrl": "https://zerosumai.au/ecosystem-management.html",
+      "ogImage": "https://zerosumai.au/assets/images/og-ecosystem.jpg"
+    },
+    "farmg8": {
+      "title": "FarmG8 Platform - Integrated Farm Management System | ZerosumagAi",
+      "description": "The complete farm management platform combining telemetry, analytics, and automation. Streamline operations, optimize resources, and maximize productivity with FarmG8.",
+      "keywords": "farm management software, agricultural platform, farm automation, telemetry systems, precision agriculture, farm analytics Australia",
+      "canonicalUrl": "https://zerosumai.au/farmg8.html",
+      "ogImage": "https://zerosumai.au/assets/images/og-farmg8.jpg"
+    },
+    "soil": {
+      "title": "Smart Soil Management & Monitoring Solutions | ZerosumagAi",
+      "description": "Advanced soil health monitoring, nutrient management, and precision agriculture solutions. Optimize soil conditions and crop yields with intelligent soil management technology.",
+      "keywords": "soil monitoring, precision agriculture, soil health, nutrient management, smart farming sensors, agricultural soil testing",
+      "canonicalUrl": "https://zerosumai.au/soil.html",
+      "ogImage": "https://zerosumai.au/assets/images/og-soil.jpg"
+    },
+    "climate-water": {
+      "title": "Climate & Water Management Solutions | ZerosumagAi",
+      "description": "Intelligent climate monitoring and water management systems for sustainable farming. Optimize irrigation, track weather patterns, and adapt to climate change with smart technology.",
+      "keywords": "climate monitoring agriculture, smart irrigation, water management farming, weather tracking, sustainable water use, climate adaptation farming",
+      "canonicalUrl": "https://zerosumai.au/climate-water.html",
+      "ogImage": "https://zerosumai.au/assets/images/og-climate.jpg"
+    },
+    "plants-ecology": {
+      "title": "Plant Health & Ecological Monitoring | ZerosumagAi",
+      "description": "Comprehensive plant health monitoring and ecological assessment solutions. Track crop health, monitor biodiversity, and optimize growing conditions with advanced sensors.",
+      "keywords": "plant health monitoring, crop monitoring, ecological assessment, biodiversity tracking, precision horticulture, smart crop management",
+      "canonicalUrl": "https://zerosumai.au/plants-ecology.html",
+      "ogImage": "https://zerosumai.au/assets/images/og-plants.jpg"
+    },
+    "over-the-fence": {
+      "title": "Over the Fence - Agricultural Insights & Community | ZerosumagAi",
+      "description": "Connect with the agricultural community, share insights, and learn from fellow farmers. Join our 'Over the Fence' platform for agricultural knowledge sharing and networking.",
+      "keywords": "agricultural community, farming insights, agricultural networking, farm knowledge sharing, farming best practices, agricultural collaboration",
+      "canonicalUrl": "https://zerosumai.au/over-the-fence.html",
+      "ogImage": "https://zerosumai.au/assets/images/og-community.jpg"
+    }
+  },
+  "structuredData": {
+    "organization": {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ZerosumagAi",
+      "alternateName": "Zerosum Agriculture",
+      "url": "https://zerosumai.au",
+      "logo": "https://zerosumai.au/assets/images/logo.png",
+      "description": "Leading Australian agricultural technology company specializing in smart farming, IoT solutions, carbon abatement, and sustainable agriculture practices.",
+      "foundingDate": "2023",
+      "industry": "Agricultural Technology",
+      "numberOfEmployees": "1-10",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Queensland",
+        "addressRegion": "QLD",
+        "addressCountry": "AU"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+61-XXX-XXX-XXX",
+        "contactType": "customer service",
+        "email": "info@zerosumai.au",
+        "availableLanguage": "English"
+      },
+      "sameAs": [
+        "https://twitter.com/ZerosumagAi",
+        "https://www.linkedin.com/company/zerosumagAi",
+        "https://www.facebook.com/ZerosumagAi"
+      ]
+    },
+    "website": {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ZerosumagAi",
+      "url": "https://zerosumai.au",
+      "description": "Smart farming and agricultural technology solutions for sustainable agriculture",
+      "inLanguage": "en-AU",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://zerosumai.au/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  },
+  "seoSettings": {
+    "robotsTxt": {
+      "userAgent": "*",
+      "allow": "/",
+      "disallow": ["/admin/", "/private/", "/temp/"],
+      "sitemap": "https://zerosumai.au/sitemap.xml"
+    },
+    "sitemap": {
+      "changefreq": "weekly",
+      "priority": {
+        "home": "1.0",
+        "main_pages": "0.8",
+        "sub_pages": "0.6",
+        "blog_posts": "0.7"
+      }
+    },
+    "performance": {
+      "preloadFonts": [
+        "assets/fonts/inter-var.woff2"
+      ],
+      "preloadImages": [
+        "assets/images/hero-farm.jpg",
+        "assets/images/logo.png"
+      ],
+      "lazyLoadImages": true,
+      "minifyAssets": true,
+      "enableGzip": true,
+      "cacheControl": "max-age=31536000"
+    }
+  }
+}

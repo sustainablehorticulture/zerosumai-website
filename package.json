@@ -1,0 +1,32 @@
+{
+  "name": "zerosumai-website",
+  "version": "1.0.0",
+  "description": "Modern website for Zerosum Agriculture - Smart farming solutions for a sustainable future",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx live-server --port=3000 --open=/",
+    "build": "echo 'Static site - no build process required'",
+    "deploy": "echo 'Ready for deployment to zerosumai.au'"
+  },
+  "keywords": [
+    "agriculture",
+    "smart-farming",
+    "iot",
+    "sustainability",
+    "carbon-abatement",
+    "precision-agriculture"
+  ],
+  "author": "Zerosum Agriculture",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zerosumai/website.git"
+  },
+  "homepage": "https://zerosumai.au",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

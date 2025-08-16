@@ -1,0 +1,120 @@
+{
+  "name": "ZerosumagAi - Smart Farming Solutions",
+  "short_name": "ZerosumagAi",
+  "description": "Leading Australian agricultural technology company specializing in smart farming, IoT solutions, carbon abatement, and sustainable agriculture practices.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2E7D32",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en-AU",
+  "dir": "ltr",
+  "categories": ["agriculture", "technology", "farming", "iot", "sustainability"],
+  "screenshots": [
+    {
+      "src": "images/screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "ZerosumagAi Desktop View"
+    },
+    {
+      "src": "images/screenshot-mobile.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "ZerosumagAi Mobile View"
+    }
+  ],
+  "icons": [
+    {
+      "src": "images/android-icon-36x36.png",
+      "sizes": "36x36",
+      "type": "image/png",
+      "density": "0.75"
+    },
+    {
+      "src": "images/android-icon-48x48.png",
+      "sizes": "48x48",
+      "type": "image/png",
+      "density": "1.0"
+    },
+    {
+      "src": "images/android-icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "density": "1.5"
+    },
+    {
+      "src": "images/android-icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "density": "2.0"
+    },
+    {
+      "src": "images/android-icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "density": "3.0"
+    },
+    {
+      "src": "images/android-icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "density": "4.0",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "images/android-icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Energy IoT & Carbon",
+      "short_name": "Energy",
+      "description": "Energy management and carbon solutions",
+      "url": "/energy-iot-carbon.html",
+      "icons": [
+        {
+          "src": "images/shortcut-energy.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "FarmG8 Platform",
+      "short_name": "FarmG8",
+      "description": "Integrated farm management system",
+      "url": "/farmg8.html",
+      "icons": [
+        {
+          "src": "images/shortcut-farmg8.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem Management",
+      "short_name": "Ecosystem",
+      "description": "Biodiversity and ecosystem solutions",
+      "url": "/ecosystem-management.html",
+      "icons": [
+        {
+          "src": "images/shortcut-ecosystem.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://zerosumai.au/farmg8.html"
+    }
+  ],
+  "prefer_related_applications": false
+}
